@@ -1148,7 +1148,47 @@ nav.container {
   box-shadow: var(--shadow-small);
 }
 
+#events .event-card + .section-head {
+  margin-top: 56px;
+}
+
+#events .btn-outline {
+  color: var(--heading);
+  border-color: var(--border);
+}
+
+#events .btn-outline:hover {
+  border-color: var(--orange);
+}
+
+#events .btn-row {
+  justify-content: center;
+}
+
+.event-info .btn,
+#events .btn-row {
+  margin-top: 18px;
+}
+
+.event-status {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 4px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--section-alt);
+  color: var(--heading);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.event-date span {
+  display: block;
+}
+
 .event-date {
+  color: var(--heading);
+  font-size: 0.85rem;
   min-width: 100px;
   padding: 15px 18px;
   background: var(--section-alt);
